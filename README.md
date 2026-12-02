@@ -10,4 +10,3 @@ Notas:
 - En Forest-Fire y SIR el azar se saca a una interfaz `Chance` para poder controlarlo en los tests.
 
 Nota: las clases de `src/main` las he hecho con ayuda de IA, solo para poder ejecutar los tests y comprobar que funcionan.
-# problemas-unitarios
